@@ -1,0 +1,137 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ _ _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c _ _ _ _ _ _ c _ _ _ _ _ 
+Letters played: c 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y _ _ _ _ _ c _ _ _ _ y 
+Letters played: c y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b _ _ _ _ c _ _ _ _ y 
+Letters played: b c y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e _ _ e c _ _ _ _ y 
+Letters played: b c e y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e r _ e c _ r _ _ y 
+Letters played: b c e r y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e r s e c _ r _ _ y 
+Letters played: b c e r s y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e r s e c _ r _ t y 
+Letters played: b c e r s t y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e r s e c u r _ t y 
+Letters played: b c e r s t u y 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: c y b e r s e c u r i t y 
+Letters played: b c e i r s t u y 
+Mistakes: 0 / 6
+
+YOU WIN! The word was: cybersecurity
+
+Play again? (y/n): 
+
+Goodbye!
+

@@ -1,0 +1,150 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ _ _ _ 
+Letters played: e 
+Mistakes: 1 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+Word: a _ _ _ _ _ _ _ _ 
+Letters played: a e 
+Mistakes: 1 / 6
+Guess a letter: 
+>> That is not a letter.
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+Word: a _ _ _ _ _ _ _ _ 
+Letters played: a e 
+Mistakes: 1 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: a _ _ _ _ _ _ _ _ 
+Letters played: a e s 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Letter already played.
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: a _ _ _ _ _ _ _ _ 
+Letters played: a e s 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: a l _ _ _ _ _ _ _ 
+Letters played: a e l s 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========
+Word: a l _ _ _ _ _ _ _ 
+Letters played: a e l s u 
+Mistakes: 3 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+      |
+      |
+=========
+Word: a l _ _ _ _ _ _ _ 
+Letters played: a e l s u z 
+Mistakes: 4 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: a l _ _ _ _ _ _ _ 
+Letters played: a e k l s u z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ / \  |
+      |
+=========
+Word: a l _ _ _ _ _ _ _ 
+Letters played: a e k l p s u z 
+Mistakes: 6 / 6
+
+YOU LOSE! The word was: algorithm
+
+Play again? (y/n): 
+
+Goodbye!
+

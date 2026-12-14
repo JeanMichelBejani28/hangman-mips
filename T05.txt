@@ -1,0 +1,98 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m _ m _ _ _ 
+Letters played: m 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Letter already played.
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m _ m _ _ _ 
+Letters played: m 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m e m _ _ _ 
+Letters played: e m 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m e m o _ _ 
+Letters played: e m o 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m e m o r _ 
+Letters played: e m o r 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: m e m o r y 
+Letters played: e m o r y 
+Mistakes: 0 / 6
+
+YOU WIN! The word was: memory
+
+Play again? (y/n): 
+
+Goodbye!
+

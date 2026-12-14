@@ -1,0 +1,137 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: a _ _ _ _ _ _ _ _ 
+Letters played: a 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: a _ _ _ _ b _ _ _ 
+Letters played: a b 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+Word: a _ _ _ _ b _ _ _ 
+Letters played: a b c 
+Mistakes: 1 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: a _ _ _ _ b _ _ _ 
+Letters played: a b c d 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: a _ _ e _ b _ e _ 
+Letters played: a b c d e 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========
+Word: a _ _ e _ b _ e _ 
+Letters played: a b c d e f 
+Mistakes: 3 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+      |
+      |
+=========
+Word: a _ _ e _ b _ e _ 
+Letters played: a b c d e f g 
+Mistakes: 4 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: a _ _ e _ b _ e _ 
+Letters played: a b c d e f g h 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ / \  |
+      |
+=========
+Word: a _ _ e _ b _ e _ 
+Letters played: a b c d e f g h i 
+Mistakes: 6 / 6
+
+YOU LOSE! The word was: assembler
+
+Play again? (y/n): 
+
+Goodbye!
+

@@ -1,0 +1,98 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p _ _ _ _ _ _ _ _ 
+Letters played: p 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p r _ _ _ _ _ _ r 
+Letters played: p r 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p r o _ _ _ _ o r 
+Letters played: o p r 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p r o c _ _ _ o r 
+Letters played: c o p r 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p r o c e _ _ o r 
+Letters played: c e o p r 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: p r o c e s s o r 
+Letters played: c e o p r s 
+Mistakes: 0 / 6
+
+YOU WIN! The word was: processor
+
+Play again? (y/n): 
+
+Goodbye!
+

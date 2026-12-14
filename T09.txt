@@ -1,0 +1,163 @@
+
+===== HANGMAN =====
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: 
+Mistakes: 0 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: q 
+Mistakes: 1 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: q z 
+Mistakes: 2 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: q x z 
+Mistakes: 3 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+      |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: q w x z 
+Mistakes: 4 / 6
+Guess a letter: 
+>> Miss...
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: _ _ _ _ _ _ 
+Letters played: k q w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b _ _ _ _ _ 
+Letters played: b k q w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b i _ _ _ _ 
+Letters played: b i k q w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b i n _ _ _ 
+Letters played: b i k n q w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b i n a _ _ 
+Letters played: a b i k n q w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b i n a r _ 
+Letters played: a b i k n q r w x z 
+Mistakes: 5 / 6
+Guess a letter: 
+>> Good guess!
+
+  +---+
+  |   |
+  O   |
+ /|\  |
+ /    |
+      |
+=========
+Word: b i n a r y 
+Letters played: a b i k n q r w x y z 
+Mistakes: 5 / 6
+
+YOU WIN! The word was: binary
+
+Play again? (y/n): 
+
+Goodbye!
+
